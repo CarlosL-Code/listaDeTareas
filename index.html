@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Mi App de Tareas</title>
+</head>
+<body>
+
+  <div class="container">
+        <header class="header">
+            <div class="logo">
+                <img src="https://placehold.co/100x100/3498db/ffffff?text=APP" alt="Logo App">
+                <h1>Mi App de Tareas</h1>
+            </div>
+        </header>
+
+        <section class="bienvenida">
+            <h2>¡Bienvenido a tu espacio de productividad!</h2>
+            <p>Organiza tus tareas y recibe recordatorios ⏰</p>
+        </section>
+
+        <section class="lista-tareas">
+            <div class="formulario">
+                <form id="form-tarea">
+                    <input type="text" id="tarea" placeholder="Escribe tu tarea..." required>
+                    <input type="datetime-local" id="fecha-tarea">
+                    <button class="btn-agregar" type="submit">Agregar</button>
+                </form>
+                <p id="contador-tareas">Tienes 0 tareas pendientes</p>
+                <div class="progreso">
+                    <div id="barra-progreso"></div>
+                </div>
+            </div>
+
+            <ul id="lista-tareas-ul"></ul>
+        </section>
+
+        <!-- Panel flotante de recordatorio -->
+        <div id="recordatorio" class="recordatorio">
+            <p id="texto-recordatorio"></p>
+            <button id="cerrar-recordatorio">✔ Completada</button>
+        </div>
+
+        <section class="tips">
+            <h2>Frase motivacional</h2>
+            <p id="tip-texto">“¡Cada pequeño paso cuenta para lograr grandes metas!”</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>Hecho por Carlos Lozano 2025</p>
+    </footer>
+
+    <!-- Sonido de alarma -->
+    <audio id="sonido-alarma" src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" preload="auto" loop></audio>
+
+<script src="js/script.js"></script>
+</body>
+</html>
